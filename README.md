@@ -2,8 +2,9 @@
 
    $ git clone --depth=1 https://github.com/uzhackuzb-wq/password-wordlist-generator.git
 
-   Now go to cloned directory and run uzhack.py -
+  # Now go to cloned directory and run uzhack.py -
   $ cd password-wordlist-generator
+  
   $ python -m venv venv
   
   Activate virtual environment and install dependencies -
